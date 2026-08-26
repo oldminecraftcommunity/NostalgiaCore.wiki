@@ -1,5 +1,5 @@
 # Welcome to the NostalgiaCore wiki!
-![](https://camo.githubusercontent.com/6992097fbc1b4d456814a1b2ed371b30478bffdfadc91becd2d243f11ce5baf9/687474703a2f2f3138352e3131372e3135332e3135322f6e635f66617669636f6e2e706e67)
+![](https://camo.githubusercontent.com/5a483af787f8eaf23eaa76397996c7a7881eaeed6ab1d1dc31de9c4fdf389252/68747470733a2f2f6b6f74796172612e6e656b6f7765622e6f72672f696d616765732f6e6f7374616c676961636f72652e706e67)
 ## Guides
 * [[How to run a server | How-to-run-a-server]]
 ## API Reference (WIP)
