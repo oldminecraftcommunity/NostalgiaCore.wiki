@@ -1,4 +1,4 @@
-# AchievemenetAPI
+# AchievementAPI
 
 ## Functions
 
