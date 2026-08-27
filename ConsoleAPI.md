@@ -1,5 +1,3 @@
-# ConsoleAPI
-
 ## Functions
 
 ### **register**
