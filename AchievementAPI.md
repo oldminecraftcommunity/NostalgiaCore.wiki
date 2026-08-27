@@ -1,7 +1,7 @@
 ### Changelog
 - PMMP 1.3.11 (API 11) - Introduced
 
-API for registering achievements. Unlike other APIs most of the methods here are static, making it not required to have instance of AchievementAPI to use it. 
+API for registering achievements. Unlike other APIs all methods here are static, making it not required to have instance of AchievementAPI to use it. 
 
 ## Functions
 ### static `addAchievement(achievementID, achievementName, requires = [])`
