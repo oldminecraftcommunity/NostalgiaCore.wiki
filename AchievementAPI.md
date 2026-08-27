@@ -30,7 +30,6 @@ API for registering achievements. Unlike other APIs most of the methods here are
 ### static `broadcastAchievement(Player player, achievementID)`
 * <b>Description:</b> Broadcasts the achievement to the chat. If the achivement exists, the function will call [[achievement.broadcast|Events#achievement.broadcast]] event.
 * <b>Return:</b> `true` if the achievement exists, `false` otherwise
-* 
   * **Player** `player` - player to check
   * **mixed** `achievemenetID` - id of the achievement
 
