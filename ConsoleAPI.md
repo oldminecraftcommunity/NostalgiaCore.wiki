@@ -1,8 +1,5 @@
 # ConsoleAPI
 
-## Classes
-### ConsoleLoop
-
 ## Functions
 
 ### **register**
