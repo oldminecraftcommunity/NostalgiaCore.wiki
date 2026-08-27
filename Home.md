@@ -5,6 +5,7 @@
 ## Docs
 * [[How to run a server | How-to-run-a-server]]
 * [[PHAR plugins | Phar-plugins]]
+* [[Events]]
 
 ## API Reference
 * [[AchievementAPI]]
