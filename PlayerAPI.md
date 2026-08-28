@@ -1,17 +1,18 @@
+### Changelog (pre-NC changes are not listed here)
+* PMMP (pre-plugin) - introduced
+* NC 1.0.0 (pre-PMMP 1.3.12 merge, API 11) - added `multiple=false` parameter for [[PlayerAPI::get|PlayerAPI#get]]
+* NC 1.1.0 (1.0.2dev, API 12.1) - added `create=true` parameter for [[PlayerAPI::getOffline|PlayerAPI#getOffline]]
+
 WIP
 
 ## Functions
-### **registerCmd**
-* Args: (cmd, help = "")
-> **cmd** - name of cmd, String, **help** - display in help menu, optional, String
-* Returns: None
-* Description: Register a command with handler from [[PlayerAPI]].
-
-### **get**
-* Args: (name, alike = true, multiple = false)
-> **name** - player nickname, **alike** - optional value, **multiple** -  get more than 1 matches, optional value, String
-* Returns: **[[Player]] instance** or **false**
-* Description: get a player by username.
+### `get(name, alike=true, multiple=false)`
+* <b>Description:</b> Get a player by username.
+* <b>Return:</b> `false` if no player was not found, Player instance if player was found and `multiple` is `false`, array of Player instances if at least one player was found and `multiple` is `true`
+* <b>Arguments:</b>
+  * **mixed** `name` - Nickname of the player. Must be a string
+  * **mixed** `alike=true` - Attempts to get player using only a part of his name using if true.
+  * **mixed** `multiple=false` - makes the function return an array with all players that matched given parameters
 
 ### **teleport**
 * Args: (&name, &target)
