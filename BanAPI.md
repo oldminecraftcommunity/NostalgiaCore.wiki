@@ -1,6 +1,6 @@
 ### Changelog
 - PMMP 1.1dev (no API version) - Introduced
-- NC 1.1.0dev (1.0.2dev, API 12.1) deprecated [[cmdWhitelist | BanAPI#deprecated-cmdwhitelistcmd]]  
+- NC 1.1.0dev (1.0.2dev, API 12.1) deprecated [[BanAPI::cmdWhitelist | BanAPI#deprecated-cmdwhitelistcmd]]  
 
 API to ban, kick players, and check their statuses.
 
