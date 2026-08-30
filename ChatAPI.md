@@ -11,7 +11,7 @@ API for sending chat messages.
 * <b>Arguments:</b>
   * **mixed** `message` - message to send. Must be a string.
 
-### send(owner, text, whitelist=false, blacklist=false)
+### `send(owner, text, whitelist=false, blacklist=false)`
 * <b>Description:</b> Send message to others
 * <b>Return:</b> nothing
 * <b>Arguments:</b>
@@ -20,7 +20,7 @@ API for sending chat messages.
   * **mixed** whitelist - must be `false` or string[]. Considers all players to be whitelisted if false.
   * **mixed** blacklist - must be `false` or string[]. Considers no players to be blacklisted if false.
 
-### sendTo(owner, text, player)
+### `sendTo(owner, text, player)`
 * <b>Description:</b> Send message to someone
 * <b>Return:</b> nothing
 * <b>Arguments:</b>
