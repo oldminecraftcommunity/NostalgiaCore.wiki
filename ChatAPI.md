@@ -17,8 +17,8 @@ API for sending chat messages.
 * <b>Arguments:</b>
   * **mixed** `owner` - owner of the message. Must be string, instance of Player or `false`. Using `false` as value makes it send message without additional formatting.
   * **mixed** `text` - message to send.
-  * **mixed** whitelist - must be `false` or string[]. Considers all players to be whitelisted if false.
-  * **mixed** blacklist - must be `false` or string[]. Considers no players to be blacklisted if false.
+  * **mixed** `whitelist` - must be `false` or string[]. Considers all players to be whitelisted if false.
+  * **mixed** `blacklist` - must be `false` or string[]. Considers no players to be blacklisted if false.
 
 ### `sendTo(owner, text, player)`
 * <b>Description:</b> Send message to someone
