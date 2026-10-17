@@ -2,6 +2,7 @@
 * PMMP (pre-plugin) - introduced
 * NC 1.1.0 (1.0.2dev, API 12.1) - added `cmdWhitelist` into ConsoleAPI
 * NC 1.1.0 (1.0.2dev, API 12.1) - added `debug`/`info`/`notice`/`warn`/`error` static functions
+
 This API is used to manage commands.
 
 ## Functions
